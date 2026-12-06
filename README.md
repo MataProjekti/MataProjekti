@@ -13,7 +13,7 @@ A passionate frontend developer and data engineer from Serbia
 
 ## My GitHub
 
-[![mataprojekti's GitHub stats](https://gitshine.com/card/mataprojekti?theme=night)](https://gitshine.com/stats/mataprojekti)
+[![MataProjekti's GitHub stats](https://gitshine.com/card/MataProjekti)](https://gitshine.com/stats/MataProjekti)
 [![MataProjekti's GitHub badges](https://gitshine.com/badges/MataProjekti)](https://gitshine.com/stats/MataProjekti#badges)
 ## Find me
 

@@ -35,6 +35,11 @@ I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean
 |---|---|---|
 | 🛡️ **[BlackTrace](https://github.com/MataProjekti/BlackTrace)** | Cybersecurity intelligence and mini-SOC platform | React, TypeScript, FastAPI, PostgreSQL |
 | 🛋️ **[ATELIER ZERO](https://github.com/MataProjekti/atelier-zero)** | 3D product configurator and e-commerce concept | Next.js, Three.js, NestJS |
+| 🏋️ **[Gym Website](https://github.com/MataProjekti?tab=repositories)** | Responsive website presenting gym services and training programs | HTML, CSS, React, Figma |
+| 📅 **[Workout Booking App](https://github.com/MataProjekti?tab=repositories)** | Authentication, trainer and client roles, appointment scheduling | React, Firebase, Supabase |
+| ⚽ **[AI Football Match Analysis](https://github.com/MataProjekti?tab=repositories)** | Live fixtures and results with AI-generated match predictions | React, Vite, Express, API-Football, Gemini API |
+| 📄 **[AI CV Maker & Analyzer](https://github.com/MataProjekti?tab=repositories)** | CV builder with AI feedback and recommendations | React, AI, Vercel |
+| 🏀 **[Basketball Data Platform](https://github.com/MataProjekti?tab=repositories)** | Data pipeline: API ingestion, SQL transforms, quality tests, Power BI model. Powered by [SportScore](https://sportscore.com/) | PostgreSQL, SQL, Power BI |
 
 ## 🤖 AI tools
 

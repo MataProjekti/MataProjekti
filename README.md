@@ -12,14 +12,14 @@
 I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean, interactive web applications. **Open to work.**
 
 - 🔭 Currently: **Wayfair AI Agent Engineering Externship** (n8n)
-- 🌱 Learning: **PHP**
-- 💬 Ask me about: **frontend development**
+- 🌱 Learning: **advanced TypeScript and testing**
+- 💬 Ask me about: **Software Development,CyberSecurity**
 
 ## 🧰 Tech stack
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,python,c,php" alt="TypeScript, JavaScript, HTML, CSS, Python, C, PHP">
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,python,c,php" alt="TypeScript, JavaScript, HTML, CSS, Python, C, C++, PHP">
 
 **Frontend**
 

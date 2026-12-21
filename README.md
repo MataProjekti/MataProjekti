@@ -1,28 +1,49 @@
-# Hi, I'm Mateja Aleksov 👋
-
-A passionate frontend developer and data engineer from Serbia
-
-- 🔭 I'm working on Wayfair n8n AI agent Engineering Externship
-- 🌱 I'm learning Php
-- 💬 Ask me about FrontEnd
-- ⚡ Fun fact: Vibecoding is my passion.
-
-## AI I use
-
-![FIGMA MAKE](https://img.shields.io/badge/FIGMA%20MAKE-1f2328?style=for-the-badge&logo=figmamake&logoColor=white) ![CURSOR](https://img.shields.io/badge/CURSOR-1f2328?style=for-the-badge&logo=cursor&logoColor=white) ![CLAUDECODE](https://img.shields.io/badge/CLAUDECODE-1f2328?style=for-the-badge&logo=claudecode&logoColor=white) ![OpenCode.](https://img.shields.io/badge/Open%20Code-1f2328?style=for-the-badge&logo=opencode&logoColor=white) ![FreeBuff](https://img.shields.io/badge/Free%20Buff-1f2328?style=for-the-badge&logo=freebuff&logoColor=white)
-
-## My GitHub
-
-[![MataProjekti's GitHub stats](https://gitshine.com/card/MataProjekti?theme=night)](https://gitshine.com/stats/MataProjekti)
-[![MataProjekti's GitHub badges](https://gitshine.com/badges/MataProjekti)](https://gitshine.com/stats/MataProjekti#badges)
-## Find me
-
-[X](https://x.com/Mateja_SD) · [LinkedIn](https://www.linkedin.com/in/mateja-aleksov-03aa35272) · [Email](mailto:aleksovmateja050@gmail.com)
-
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3178C6&height=190&section=header&text=Mateja%20Aleksov&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Frontend%20Developer%20%7C%20Information%20Systems%20Graduate&descAlignY=58&descSize=17" alt="Mateja Aleksov, Frontend Developer" width="100%">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mataprojekti/mataprojekti/main/assets/github-card.png"
-       alt="Mateja's GitHub Profile Card"
-       width="100%">
+  <a href="https://sajt-mateja-aleksov-3v2fi1rw1-mateja-personal.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-3178C6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mateja-aleksov-03aa35272"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:aleksovmateja050@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://x.com/Mateja_SD"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
+
+## 👋 About me
+
+I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean, interactive web applications. **Open to work.**
+
+- 🔭 Currently: **Wayfair AI Agent Engineering Externship** (n8n)
+- 🌱 Learning: **PHP**
+- 💬 Ask me about: **frontend development**
+
+## 🧰 Tech stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,python,c,php" alt="TypeScript, JavaScript, HTML, CSS, Python, C, PHP">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,figma" alt="React, Next.js, Vite, Tailwind CSS, Three.js, Figma">
+
+**Backend and tools**
+
+<img src="https://skillicons.dev/icons?i=fastapi,nestjs,postgres,docker,git,github,vercel" alt="FastAPI, NestJS, PostgreSQL, Docker, Git, GitHub, Vercel">
+
+## 🚀 Featured projects
+
+| Project | Description | Built with |
+|---|---|---|
+| 🛡️ **[BlackTrace](https://github.com/MataProjekti/BlackTrace)** | Cybersecurity intelligence and mini-SOC platform | React, TypeScript, FastAPI, PostgreSQL |
+| 🛋️ **[ATELIER ZERO](https://github.com/MataProjekti/atelier-zero)** | 3D product configurator and e-commerce concept | Next.js, Three.js, NestJS |
+
+## 🤖 AI tools
+
+![Figma Make](https://img.shields.io/badge/Figma%20Make-1f2328?style=flat-square&logo=figma&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-1f2328?style=flat-square&logo=cursor&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-1f2328?style=flat-square&logo=claude&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-1f2328?style=flat-square) ![FreeBuff](https://img.shields.io/badge/FreeBuff-1f2328?style=flat-square)
+
+## 📊 GitHub activity
+
+<p align="center">
+  <a href="https://gitshine.com/stats/MataProjekti"><img src="https://gitshine.com/card/MataProjekti?theme=night" alt="GitHub stats"></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3178C6&height=100&section=footer" alt="" width="100%">

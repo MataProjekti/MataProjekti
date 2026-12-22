@@ -9,7 +9,7 @@
 
 ## 👋 About me
 
-Fullstack developer from Pirot, Serbia, building clean, interactive web applications, currently doing a Wayfair externship building AI agents. **Open to work.**
+Fullstack developer from Pirot, Serbia, building clean, interactive web applications, with a strong interest in Cybersecurity and secure software development. **Open to work.**
 
 - 🌱 Learning: **advanced TypeScript and testing**
 - 💬 Ask me about: **Software Development,CyberSecurity**

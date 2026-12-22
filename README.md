@@ -48,7 +48,11 @@ I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean
 ## 📊 GitHub activity
 
 <p align="center">
-  <a href="https://gitshine.com/stats/MataProjekti"><img src="https://gitshine.com/card/MataProjekti?theme=night" alt="GitHub stats"></a>
+  <img src="https://streak-stats.demolab.com?user=MataProjekti&theme=github-dark-blue&hide_border=true" alt="GitHub streak">
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/3178C6/MataProjekti" alt="Contribution chart" width="100%">
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3178C6&height=100&section=footer" alt="" width="100%">

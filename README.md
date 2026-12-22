@@ -45,14 +45,20 @@ I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean
 
 ![Figma Make](https://img.shields.io/badge/Figma%20Make-1f2328?style=flat-square&logo=figma&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-1f2328?style=flat-square&logo=cursor&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-1f2328?style=flat-square&logo=claude&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-1f2328?style=flat-square) ![FreeBuff](https://img.shields.io/badge/FreeBuff-1f2328?style=flat-square)
 
-## 📊 GitHub activity
+## 💻 Code mode
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MataProjekti&theme=github-dark-blue&hide_border=true" alt="GitHub streak">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3178C6&center=true&vCenter=true&width=600&lines=Building+web+apps;React+%7C+TypeScript+%7C+Next.js;Always+learning+something+new" alt="Typing animation">
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/3178C6/MataProjekti" alt="Contribution chart" width="100%">
-</p>
+```ts
+const mateja = {
+  role: "Frontend Developer",
+  location: "Pirot, Serbia",
+  stack: ["TypeScript", "React", "Next.js"],
+  learning: "Advanced TypeScript",
+  openToWork: true,
+};
+```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3178C6&height=100&section=footer" alt="" width="100%">

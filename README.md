@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3178C6&height=190&section=header&text=Mateja%20Aleksov&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Frontend%20Developer%20%7C%20Information%20Systems%20Graduate&descAlignY=58&descSize=17" alt="Mateja Aleksov, Frontend Developer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3178C6&height=190&section=header&text=Mateja%20Aleksov&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Frontend%20Developer%20%7C%20Information%20Systems%20Graduate&descAlignY=58&descSize=17" alt="Mateja Aleksov, Fullstack Developer" width="100%">
 
 <p align="center">
   <a href="https://sajt-mateja-aleksov-3v2fi1rw1-mateja-personal.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-3178C6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -9,9 +9,8 @@
 
 ## 👋 About me
 
-I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean, interactive web applications. **Open to work.**
+Fullstack developer from Pirot, Serbia, building clean, interactive web applications, currently doing a Wayfair externship building AI agents. **Open to work.**
 
-- 🔭 Currently: **Wayfair AI Agent Engineering Externship** (n8n)
 - 🌱 Learning: **advanced TypeScript and testing**
 - 💬 Ask me about: **Software Development,CyberSecurity**
 
@@ -55,7 +54,7 @@ I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean
 const mateja = {
   role: "Fullstack Developer",
   location: "Pirot, Serbia",
-  stack: ["TypeScript", "React", "Next.js"],
+  stack: ["TypeScript", "React", "Python"],
   learning: "Advanced TypeScript",
   openToWork: true,
 };

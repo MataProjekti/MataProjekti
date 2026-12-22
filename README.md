@@ -53,7 +53,7 @@ I'm a frontend developer from Pirot, Serbia, who enjoys turning ideas into clean
 
 ```ts
 const mateja = {
-  role: "Frontend Developer",
+  role: "Fullstack Developer",
   location: "Pirot, Serbia",
   stack: ["TypeScript", "React", "Next.js"],
   learning: "Advanced TypeScript",
